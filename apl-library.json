@@ -1,0 +1,20 @@
+{
+  "name": "pytorch_frame",
+  "package": "pytorch-frame",
+  "version": "1.0.0",
+  "title": "مكتبة pytorch_frame — مكتبة torch_frame للغة APL للغة APL",
+  "description": "مكتبة torch_frame للغة APL. كلمات عربية للغة APL تلف حزمة torch_frame.",
+  "entry": "pytorch_frame_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytorch-frame"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytorch_frame"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytorch_frame"
+}
