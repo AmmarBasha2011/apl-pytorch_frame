@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pytorch_frame للغة APL
 
 مكتبة torch_frame للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `torch_frame`.
